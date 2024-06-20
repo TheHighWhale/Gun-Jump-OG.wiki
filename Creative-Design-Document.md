@@ -45,10 +45,16 @@ Must traverse the map with a variety of weapons that will need to be unlocked af
 
 ### Player HUD
 * Health bar
-* Stamina bar
+* Ammunition count
 * Mini map
-* Location tags
 
-### Map
+### Maps
+* Military base
+* Sci-fi style ship
+* Post apocalyptic desert
 
 ### Objectives
+* Kill all enemies
+* Reach the exit point
+* Time trials
+* Acquire new guns
