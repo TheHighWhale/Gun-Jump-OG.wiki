@@ -67,7 +67,7 @@ This is a 2D side scroller game where the player will need to utilise a wide var
 * Power
 * Burst capacity
 
-# Player
+### Player
 * Speed
 * Jump height
 * Weapon carry capacity
