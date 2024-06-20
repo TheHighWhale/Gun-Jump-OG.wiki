@@ -118,4 +118,4 @@ Must traverse the map with a variety of weapons that will need to be unlocked af
 * PS5
 * Xbox Series S/X
 * Mobile
-* Switch
+* Nintendo Switch
