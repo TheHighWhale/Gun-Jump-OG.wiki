@@ -55,10 +55,7 @@ This is a 2D side scroller game where the player will need to utilise a wide var
 * Settings
 * Controls
 * Quit level
-* Restart level
-
-### Interaction UI
-* Interaction button hovering over pickup or open object 
+* Restart level 
 
 ### Player HUD
 * Health bar
