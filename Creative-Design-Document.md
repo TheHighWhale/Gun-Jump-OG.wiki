@@ -28,12 +28,16 @@ Must traverse the map with a variety of weapons that will need to be unlocked af
 
 ## Audio
 ### Music
-*
+* 80s sci-fi
+* Hard rock
 
 ### Movement
-*
+* Foot steps
+* Jump grunt
+* Different weapon sounds i.e. shotgun bursts, pistol single shots, assault rifle bursts
 
 ### Assets
+* Explosions
 * 
 
 ## UI
@@ -48,12 +52,12 @@ Must traverse the map with a variety of weapons that will need to be unlocked af
 * Ammunition count
 * Mini map
 
-### Maps
+## Maps
 * Military base
 * Sci-fi style ship
 * Post apocalyptic desert
 
-### Objectives
+## Objectives
 * Kill all enemies
 * Reach the exit point
 * Time trials
