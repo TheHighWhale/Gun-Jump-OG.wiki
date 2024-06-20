@@ -8,17 +8,21 @@ This is a 2D side scroller game where the player will need to utilise a wide var
 * Enemy AI
 
 ## Controls
-### Keyboard
+### Keyboard and Mouse
 * A & D for horizontal movement
 * Mouse movement to rotate gun to desired position
 * Left mouse click to fire weapon
 * Scroll wheel to cycle through weapons
+* Q to interact with objects
+* Space to jump
 
 ### Gamepad
 * Left stick for horizontal movement
 * Right stick to rotate gun to desired position
 * Right trigger to fire weapon
 * North button to cycle through weapons 
+* West button to interact with objects
+* South button to jump
 
 ## Art Style
 * 2D pixel
