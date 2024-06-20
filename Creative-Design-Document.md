@@ -7,9 +7,6 @@ This is a 2D side scroller game where the player will need to utilise a wide var
 * 360 degree weapon movement
 * Enemy AI
 
-## Tutorial Level
-Must traverse the map with a variety of weapons that will need to be unlocked after this first level.
-
 ## Controls
 ### Keyboard
 * A & D for horizontal movement
@@ -52,10 +49,25 @@ Must traverse the map with a variety of weapons that will need to be unlocked af
 * Ammunition count
 * Mini map
 
+## Weapons
+* Single shot pistol
+* Burst pistol
+* Single shot assault rifle
+* Burst assault rifle
+* Fully automatic assault rifle
+* Shotgun
+* Grenade launcher
+* Rocket launcher
+* Sniper rifle
+* Sci-fi laser weapons
+
 ## Maps
 * Military base
 * Sci-fi style ship
 * Post apocalyptic desert
+
+### Tutorial Level
+Must traverse the map with a variety of weapons that will need to be unlocked after this first level.
 
 ## Objectives
 * Kill all enemies
