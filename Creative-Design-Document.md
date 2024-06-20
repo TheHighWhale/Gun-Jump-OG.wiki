@@ -1,1 +1,1 @@
-Welcome to the Gun-Jump wiki!
+**GUN JUMP CDD**
