@@ -15,6 +15,7 @@ This is a 2D side scroller game where the player will need to utilise a wide var
 * Scroll wheel to cycle through weapons
 * Q to interact with objects
 * Space to jump
+* Mouse movement and left click to interact with menus
 
 ### Gamepad
 * Left stick for horizontal movement
@@ -23,6 +24,7 @@ This is a 2D side scroller game where the player will need to utilise a wide var
 * North button to cycle through weapons 
 * West button to interact with objects
 * South button to jump
+* D-pad, south button and east button to interact with menus
 
 ## Art Style
 * 2D pixel
