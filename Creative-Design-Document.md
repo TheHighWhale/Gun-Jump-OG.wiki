@@ -35,7 +35,6 @@ This is a 2D side scroller game where the player will need to utilise a wide var
 
 ### Assets
 * Explosions
-* 
 
 ## UI
 ### Main Menu
