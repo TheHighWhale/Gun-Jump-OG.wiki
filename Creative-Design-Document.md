@@ -61,16 +61,30 @@ This is a 2D side scroller game where the player will need to utilise a wide var
 * Sniper rifle
 * Sci-fi laser weapons
 
+## Upgrades
+### Weapons
+* Speed
+* Ammo capacity
+* Power
+* Burst capacity
+
+# Player
+* Speed
+* Jump height
+* Weapon carry capacity
+
 ## Maps
+### Tutorial Level
+Must traverse the map with a variety of weapons that will need to be unlocked after this first level.
+
+### Main Levels
 * Military base
 * Sci-fi style ship
 * Post apocalyptic desert
-
-### Tutorial Level
-Must traverse the map with a variety of weapons that will need to be unlocked after this first level.
 
 ## Objectives
 * Kill all enemies
 * Reach the exit point
 * Time trials
 * Acquire new guns
+* Earn currency to unlock new cosmetics and weapon upgrades
