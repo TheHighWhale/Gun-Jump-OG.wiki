@@ -112,3 +112,10 @@ Must traverse the map with a variety of weapons that will need to be unlocked af
 * Find all weapons
 * Fully upgrade all weapons
 * Beat master time on all levels
+
+## Platform options
+* Steam
+* PS5
+* Xbox Series S/X
+* Mobile
+* Switch
