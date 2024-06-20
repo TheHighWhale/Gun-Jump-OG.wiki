@@ -102,3 +102,14 @@ Must traverse the map with a variety of weapons that will need to be unlocked af
 * Time trials
 * Acquire new guns
 * Earn currency to unlock new cosmetics and weapon upgrades
+
+## Achievements/Trophies
+* Finish tutorial
+* First weapon upgrade
+* 100% at each level
+* 100% complete the game
+* Find first weapon
+* Find 50% of weapons
+* Find all weapons
+* Fully upgrade all weapons
+* Beat master time on all levels
