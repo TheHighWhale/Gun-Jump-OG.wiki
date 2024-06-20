@@ -1,29 +1,30 @@
 # GUN JUMP
 ## High Concept
-This is a survival game where the player begins trapped on a desert island and need to build a boat to get inland, only to find they're hopelessly lost and must survive against the elements and local tribes looking to end your attempts.
+This is a 2D side scroller game where the player will need to utilise a wide variety of weapons to propel themselves across maps to gain entry to difficult to access areas, as well as take down enemies and become the ultimate gun jumper.
 
 ## Mechanics
-* Scavenging system.
-* Base building.
-* Dynamic weather events: Storms, heatwaves, tidal waves etc.
-* Crafting: Weapons, tools etc.
-* Hunger.
-* Sleep.
-* Temperature effects: Freezing so need fire/shelter, overheating so dehydrate faster.
-* Fishing: Rod, spear.
+* Basic movement including a single jump
+* 360 degree weapon movement
+* Enemy AI
 
 ## Tutorial Level
-Must escape first island on a boat after learning basic mechanics. Must scavenge, build tools to build the boat, make a basic base with campfire.
+Must traverse the map with a variety of weapons that will need to be unlocked after this first level.
 
 ## Controls
 ### Keyboard
-*
+* A & D for horizontal movement
+* Mouse movement to rotate gun to desired position
+* Left mouse click to fire weapon
+* Scroll wheel to cycle through weapons
 
 ### Gamepad
-*
+* Left stick for horizontal movement
+* Right stick to rotate gun to desired position
+* Right trigger to fire weapon
+* North button to cycle through weapons 
 
 ## Art Style
-*
+* 2D pixel
 
 ## Audio
 ### Music
