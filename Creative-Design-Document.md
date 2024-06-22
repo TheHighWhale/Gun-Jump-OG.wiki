@@ -92,7 +92,7 @@ This is a 2D side scroller game where the player will need to utilise a wide var
 ## Maps
 ### Tutorial Level
 Must traverse the map with a variety of weapons that will need to be unlocked after this first level.
-*Tutorial level:
+* Tutorial level:
 Upon first start player is spawned at a low point in a map un able to jump out of a deep trench . A text box appear (old man at the top) “ahh help please I’m being mugged” the player continues “ I’d help but I’m stuck my self” 
 A weapon is dropped from above “ here use  this but don’t jump the gun on my account”
 The player uses the gun to escape the trench to find the old man npc standing alone “ I told you not to hurry I’m fine, start throwing guns around willy-nilly and people generally leave you alone, any way you can keep that one”
