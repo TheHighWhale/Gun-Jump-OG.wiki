@@ -123,8 +123,8 @@ To continue on the player needs to find the exit door located behind.
 * Coop – 2 player story mode 
 * Deathmatch - Smaller maps, single or team based games, 2 to 8 players
 * Gun (Death) Ball – Players can hit ball with weapons or body to force it into enemy’s goal, 2 to 4 players
-* Hide and seek – 1 player has a limited light emitting from themselves that is obscured by objects/obstacles, seeker can see muzzle flashes in the dark, all other players can see as normal, 2 to 8 players
-notes - If possible a random map generator to increase replayability and random outcomes.
+* Hide and Seek – 1 player has a limited light emitting from themselves that is obscured by objects/obstacles, seeker can see muzzle flashes in the dark, all other players can see as normal, 2 to 8 players.
+* Note - If possible a random map generator to increase replayability and random outcomes.
 
 ## PEGI Rating
 * TBD
