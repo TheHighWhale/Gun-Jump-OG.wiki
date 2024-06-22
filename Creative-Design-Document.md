@@ -1,6 +1,6 @@
 # GUN JUMP
 ## High Concept
-This is a 2D side scroller game where the player will need to utilise a wide variety of weapons to propel themselves across maps to gain entry to difficult to access areas, as well as take down enemies and become the ultimate gun jumper.
+Gun Jump is a fast paced, 2.5D platformer where movement is key to survival. Players can’t take many hits, especially from high ranking weapons. Collect in game weapons to advanced and take on your friends, and power up or hide to gain a tactical advantage. Don’t jump the gun, gun the jump.
 
 ## Mechanics
 * Basic movement including a single jump
