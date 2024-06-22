@@ -10,8 +10,8 @@
 * Beat master time on all levels
 
 ## Platform options
-Steam 
-PS5 
-Xbox Series S/X 
-Mobile 
-Nintendo Switch 
+* Steam 
+* PS5 
+* Xbox Series S/X 
+* Mobile 
+* Nintendo Switch 
