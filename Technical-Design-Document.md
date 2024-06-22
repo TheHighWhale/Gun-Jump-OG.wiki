@@ -1,4 +1,4 @@
-##Achievements/Trophies
+## Achievements/Trophies
 * Finish tutorial
 * First weapon upgrade
 * 100% at each level
