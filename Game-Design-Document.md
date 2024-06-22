@@ -123,22 +123,3 @@ To continue on the player needs to find the exit door located behind.
 * Gun (death) ball – players can hit ball with weapons or body to force it  into enemy’s goal 2 to 4 players
 * Hide and seek – 1 player has a limited light emitting from them selves that is obscured by objects/obstacles, seeker can see muzzle flashes in the dark  All other players can see as normal. 2 to 8 players
 notes - if possible a random map generator to increase replay-ability and random outcome's 
-
-
-## Achievements/Trophies
-* Finish tutorial
-* First weapon upgrade
-* 100% at each level
-* 100% complete the game
-* Find first weapon
-* Find 50% of weapons
-* Find all weapons
-* Fully upgrade all weapons
-* Beat master time on all levels
-
-## Platform options
-* Steam
-* PS5
-* Xbox Series S/X
-* Mobile
-* Nintendo Switch
