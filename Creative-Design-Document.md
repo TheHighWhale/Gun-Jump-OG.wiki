@@ -117,6 +117,13 @@ To continue on the player needs to find the exit door located behind.
 * Acquire new guns
 * Earn currency to unlock new cosmetics and weapon upgrades
 
+## Multiplayer modes: 
+* Coop – 2 player story mode 
+* Death match - Smaller maps single or team based games 2 to 8 players
+* Gun (death) ball – players can hit ball with weapons or body to force it  into enemy’s goal 2 to 4 players
+* Hide and seek – 1 player has a limited light emitting from them selves that is obscured by objects/obstacles, seeker can see muzzle flashes in the dark  All other players can see as normal. 2 to 8 players
+
+
 ## Achievements/Trophies
 * Finish tutorial
 * First weapon upgrade
