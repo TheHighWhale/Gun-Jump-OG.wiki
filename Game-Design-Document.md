@@ -27,7 +27,8 @@ Gun Jump is a fast paced, 2.5D platformer where movement is key to survival. Pla
 * D-pad, south button and east button to interact with menus
 
 ## Art Style
-* 8bit style 2d side scrolling
+* 8bit style 2d characters and some assets
+* 3D environment with 2d assets over
 
 ## Audio
 ### Music
@@ -41,7 +42,7 @@ Gun Jump is a fast paced, 2.5D platformer where movement is key to survival. Pla
 
 ### Assets
 * Explosions
-* muzzle flashes
+* Muzzle flashes
 
 ## UI
 ### Main Menu
@@ -76,7 +77,7 @@ Gun Jump is a fast paced, 2.5D platformer where movement is key to survival. Pla
 * Sci-fi laser weapons
 * Katana
 
-## Upgrades/pick ups
+## Pick ups
 ### Weapons
 * Speed
 * Ammo capacity
@@ -84,6 +85,7 @@ Gun Jump is a fast paced, 2.5D platformer where movement is key to survival. Pla
 * Burst capacity
 * health
 
+## Upgrades
 ### Player
 * Speed
 * Jump height
@@ -93,9 +95,9 @@ Gun Jump is a fast paced, 2.5D platformer where movement is key to survival. Pla
 ### Tutorial Level
 Must traverse the map with a variety of weapons that will need to be unlocked after this first level.
 * Tutorial level:
-Upon first start player is spawned at a low point in a map un able to jump out of a deep trench . A text box appear (old man at the top) “ahh help please I’m being mugged” the player continues “ I’d help but I’m stuck my self” 
-A weapon is dropped from above “ here use  this but don’t jump the gun on my account”
-The player uses the gun to escape the trench to find the old man npc standing alone “ I told you not to hurry I’m fine, start throwing guns around willy-nilly and people generally leave you alone, any way you can keep that one”
+Upon start, the player is spawned at a low point in a map unable to jump out of a deep trench. A text box appears (old man at the top) “ahh help please I’m being mugged”. The player continues “ I’d help but I’m stuck my self.” 
+A weapon is dropped from above, “here use this, but don’t jump the gun on my account.”
+The player uses the gun to escape the trench to find the old man NPC standing alone. “I told you not to hurry I’m fine, start throwing guns around willy-nilly and people generally leave you alone, any way you can keep that one.”
 To continue on the player needs to find the exit door located behind.
 
 
@@ -103,11 +105,11 @@ To continue on the player needs to find the exit door located behind.
 * Military base
 * Post apocalyptic desert
 * The country
-* Flooding Forest _ escape the rising tide as fast as you can
-* Snow storm_ avoid random avalanche
-* Halloween _ spawn points release swarms of climbing jumping horrors. upgrade through a tear list of you unlocked weapons to survive
-* Christmas _ 
-* Space _ zero g environment no ground or jumping  avoid space holes or you may get sucked in.
+* Flooding Forest - Escape the rising tide as fast as you can
+* Snow storm - Avoid random avalanche
+* Halloween - Spawn points release swarms of climbing jumping horrors. Upgrade through a tear list of you unlocked weapons to survive
+* Christmas 
+* Space - Zero g environment no ground or jumping  avoid space holes or you may get sucked in.
 * Sci-fi style ship
 
 ## Objectives
@@ -119,7 +121,7 @@ To continue on the player needs to find the exit door located behind.
 
 ## Multiplayer modes: 
 * Coop – 2 player story mode 
-* Death match - Smaller maps single or team based games 2 to 8 players
-* Gun (death) ball – players can hit ball with weapons or body to force it  into enemy’s goal 2 to 4 players
-* Hide and seek – 1 player has a limited light emitting from them selves that is obscured by objects/obstacles, seeker can see muzzle flashes in the dark  All other players can see as normal. 2 to 8 players
-notes - if possible a random map generator to increase replay-ability and random outcome's 
+* Deathmatch - Smaller maps, single or team based games, 2 to 8 players
+* Gun (Death) Ball – Players can hit ball with weapons or body to force it into enemy’s goal, 2 to 4 players
+* Hide and seek – 1 player has a limited light emitting from themselves that is obscured by objects/obstacles, seeker can see muzzle flashes in the dark, all other players can see as normal, 2 to 8 players
+notes - If possible a random map generator to increase replayability and random outcomes.
