@@ -15,3 +15,6 @@
 
 ![1000013822](https://github.com/TheHighWhale/Gun-Jump/assets/173565332/b29f5a08-c302-4c06-8789-fc151487442a)
 (If I create each layer as a separate transparent png we could create a parallax effect for a depth illusion)
+
+
+Note to self all Sprites created in 32x32 upscale x5 to 160x160
