@@ -8,6 +8,8 @@
 ![1719087964771](https://github.com/TheHighWhale/Gun-Jump/assets/173565332/f57c2945-714a-4ebe-ae09-69e645fb0a7a)
 ![1719087676946](https://github.com/TheHighWhale/Gun-Jump/assets/173565332/a052e2e0-86e3-4362-bc4e-6ef426f1d972)
 ![1719089491858](https://github.com/TheHighWhale/Gun-Jump/assets/173565332/2847be75-9e39-4ae7-9595-57d9e44a0f18)
+![1000013855](https://github.com/TheHighWhale/Gun-Jump/assets/173565332/6ebc8fb6-a0a7-4d39-ac68-bfbbae77fd4b)
+
 
 # Scene backing test
 
